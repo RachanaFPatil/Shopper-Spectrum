@@ -74,7 +74,7 @@ The original dataset, cleaned datasets, RFM analysis outputs and project visuali
 
 **Access the complete project files and datasets:**
 
-[Google Drive – Shopper Spectrum](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+[Google Drive – Shopper Spectrum](https://drive.google.com/drive/folders/1xKyFPQWCP1ebDThOlm0m-VuFl4zQ2Tbg?usp=sharing)
 
 
 Make sure the files are downloaded and placed in the model directory expected by `app.py` before running the application.
