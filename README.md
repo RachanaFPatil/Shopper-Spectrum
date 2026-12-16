@@ -35,34 +35,47 @@ The project combines **RFM Analysis, K-Means Clustering, and Item-Based Collabor
 - Streamlit
 - Joblib
 
+
 ## 📁 Repository Structure
 
 ```text
 Shopper-Spectrum/
+│
+├── .streamlit/
+│   └── config.toml
+│
+├── models/
+│   ├── kmeans_model.pkl
+│   ├── rfm_scaler.pkl
+│   ├── cluster_labels.json
+│   ├── product_similarity.npy
+│   └── product_names.json
 │
 ├── app.py
 ├── requirements.txt
 └── README.md
 ```
 
-The application uses additional supporting files, including trained models, the RFM scaler, cluster labels, product names and the product similarity matrix.
-
-These files, along with the datasets and analysis outputs, are maintained separately in Google Drive.
-
 ## 📦 Supporting Files
 
-The following files are required to run the complete application:
+The `models/` directory contains the pre-trained models and supporting files required by the application:
 
 | File | Purpose |
 |---|---|
 | `kmeans_model.pkl` | Trained K-Means clustering model |
-| `rfm_scaler.pkl` | RFM feature standardization |
-| `cluster_labels.json` | Customer segment labels |
-| `product_similarity.npy` | Precomputed product similarity matrix |
-| `product_names.json` | Product names used by the recommendation system |
+| `rfm_scaler.pkl` | Standardizes customer RFM features |
+| `cluster_labels.json` | Maps cluster IDs to customer segments |
+| `product_similarity.npy` | Stores the precomputed product similarity matrix |
+| `product_names.json` | Stores product names for recommendations |
 
-**Access the supporting project files:**  
-[Google Drive – Shopper Spectrum Project Files](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+The `.streamlit/` directory contains the Streamlit application configuration.
+
+The original dataset, cleaned datasets, RFM analysis outputs and project visualizations are maintained separately in Google Drive.
+
+**Access the complete project files and datasets:**
+
+[Google Drive – Shopper Spectrum](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+
 
 Make sure the files are downloaded and placed in the model directory expected by `app.py` before running the application.
 
